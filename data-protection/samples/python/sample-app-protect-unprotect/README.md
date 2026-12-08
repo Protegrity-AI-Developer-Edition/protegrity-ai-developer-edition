@@ -16,7 +16,7 @@ This interactive Jupyter notebook provides the fastest way to make your first Pr
 ## Requirements
 
 **For Both Options:**
-- Valid Protegrity Developer Edition credentials. **Get your API credentials here -** [https://www.protegrity.com/developers/dev-edition-api](https://www.protegrity.com/developers/dev-edition-api)
+- A Google or GitHub account to sign in (or [Developer Edition API credentials](https://www.protegrity.com/developers/dev-edition-api))
 
 - Internet connection (for API calls)
 
@@ -27,10 +27,7 @@ This interactive Jupyter notebook provides the fastest way to make your first Pr
 
 ### Option 1: Run in Browser (Recommended for First-Time Users)
 
-Click the Binder badge above to launch an interactive environment. You'll need:
-- Email address (from registration)
-- Password (from registration)
-- API Key (from registration email)
+Click the Binder badge above to launch an interactive environment. In the notebook, sign in with Google or GitHub, or enter your email, password, and API key.
 
 ### Option 2: Run Locally
 

@@ -6,14 +6,15 @@ Sample applications demonstrating how to use Protegrity's Application Protector 
 
 - Java 8 or later
 - Maven 3.6+ (or use the included Maven wrapper `./mvnw`)
-- Protegrity AI Developer Edition credentials:
-  - `DEV_EDITION_EMAIL`
-  - `DEV_EDITION_PASSWORD`
-  - `DEV_EDITION_API_KEY`
+- Protegrity AI Developer Edition credentials, either:
+  - Sign in with Google or GitHub using `pty auth login` (the `pty` command comes with the Python package `protegrity-ai-developer-python`). The SDK uses the saved `~/.protegrity/credentials.json` automatically; or
+  - Set `DEV_EDITION_EMAIL`, `DEV_EDITION_PASSWORD`, and `DEV_EDITION_API_KEY`
 
 ## Quick Start
 
-### 1. Set Environment Variables
+### 1. Provide Credentials
+
+If you signed in with `pty auth login`, skip this step. Otherwise set environment variables:
 
 ```bash
 export DEV_EDITION_EMAIL="your-email@example.com"
@@ -166,9 +167,9 @@ samples/java/
 ## Dependencies
 
 The project uses:
-- **Application Protector Java** (`com.protegrity:application-protector-java:1.1.0`)
+- **Application Protector Java** (`com.protegrity:application-protector-java:1.2.0`)
   - Core data protection SDK
-- **Protegrity Developer Edition** (`com.protegrity:protegrity-ai-developer-edition:1.1.0`)
+- **Protegrity Developer Edition** (`com.protegrity:protegrity-ai-developer-edition:1.2.0`)
   - Data discovery and advanced utilities
 - **Jackson** - JSON processing
 - **SLF4J/Logback** - Logging
@@ -176,17 +177,17 @@ The project uses:
 
 ## Configuration
 
-Samples can be configured via:
+Provide credentials in **one** of these ways:
 
-1. **Environment Variables** (recommended):
-   ```bash
-   export DEV_EDITION_EMAIL="..."
-   export DEV_EDITION_PASSWORD="..."
-   export DEV_EDITION_API_KEY="..."
-   ```
+- **Sign in with Google or GitHub** (recommended): run `pty auth login`. The SDK uses the saved sign-in automatically; or
+- **Environment variables**: set all three.
+  ```bash
+  export DEV_EDITION_EMAIL="..."
+  export DEV_EDITION_PASSWORD="..."
+  export DEV_EDITION_API_KEY="..."
+  ```
 
-2. **Configuration File** (optional):
-   Create `config.json` with sample-specific settings
+Optionally, create `config.json` with sample-specific settings.
 
 ## Troubleshooting
 
@@ -209,7 +210,7 @@ Samples can be configured via:
 ```
 Error: DEV_EDITION_EMAIL environment variable not set
 ```
-Solution: Set all three required environment variables
+Solution: Run `pty auth login`, or set all three environment variables (`DEV_EDITION_EMAIL`, `DEV_EDITION_PASSWORD`, `DEV_EDITION_API_KEY`)
 
 **Connection timeout:**
 ```

@@ -25,14 +25,14 @@
         <dependency>
             <groupId>com.protegrity</groupId>
             <artifactId>application-protector-java</artifactId>
-            <version>1.1.0</version>
+            <version>1.2.0</version>
         </dependency>
 
         <!-- Protegrity AI Developer Edition -->
         <dependency>
             <groupId>com.protegrity</groupId>
             <artifactId>protegrity-ai-developer-edition</artifactId>
-            <version>1.1.0</version>
+            <version>1.2.0</version>
         </dependency>
 
         <!-- Jackson for JSON processing -->
