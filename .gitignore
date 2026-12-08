@@ -89,3 +89,6 @@ out/
 
 db.sqlite3
 .env
+
+# Jupyter
+.ipynb_checkpoints/

@@ -2,6 +2,15 @@
 
 All notable changes to the Protegrity AI Developer Edition project will be documented in this file.
 
+## [1.3.0] - 2026-12-22
+
+### 🎉 Added
+- **Sign in with Google or GitHub.** `pty auth login` (Python SDK 1.3.0) creates your account on first use and saves credentials that both the Python and Java SDKs use automatically. `DEV_EDITION_*` environment variables continue to work.
+
+### 🔄 Changed
+- Python SDK updated to **1.3.0** and Java SDK to **1.2.0**.
+- Operating system certificates are now trusted by both SDKs, so networks with HTTPS inspection work without extra setup.
+
 ## [1.2.0] - 2026-06-30
 
 This release reorganizes the repository around self-contained feature directories, adds a new **Anonymization** feature, refreshes Data Discovery and Semantic Guardrail, and introduces a guided path for graduating your application from Developer Edition to **Team Edition**.

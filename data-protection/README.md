@@ -17,7 +17,7 @@ Protect and unprotect data using tokenization and encryption via the Protegrity 
 ## Prerequisites
 
 - Registered credentials for the AI Developer Edition API Service (see [main README](../README.md)).
-- Environment variables `DEV_EDITION_EMAIL`, `DEV_EDITION_PASSWORD`, and `DEV_EDITION_API_KEY` exported.
+- Either sign in with `pty auth login` (Google or GitHub), or export the environment variables `DEV_EDITION_EMAIL`, `DEV_EDITION_PASSWORD`, and `DEV_EDITION_API_KEY`.
 
 ## Quick Start
 
