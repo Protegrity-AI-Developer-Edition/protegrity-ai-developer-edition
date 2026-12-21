@@ -1,15 +1,15 @@
 <div align="center">
 
 # Protegrity AI Developer Edition
-[![Version](https://img.shields.io/badge/version-1.2.0-green.svg?style=flat)](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-edition/releases)
+[![Version](https://img.shields.io/badge/version-1.3.0-green.svg?style=flat)](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-edition/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-edition/blob/main/LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg?style=flat)](https://www.python.org/downloads/)
 [![Java 11+](https://img.shields.io/badge/java-11+-blue.svg?style=flat)](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)](https://www.linux.org/)
 [![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows/)
 [![macOS](https://img.shields.io/badge/mac%20os-000000?style=flat&logo=macos&logoColor=F0F0F0)](https://www.apple.com/macos/)
-[![PyPI 1.2.2](https://img.shields.io/pypi/v/protegrity-ai-developer-python.svg)](https://pypi.org/project/protegrity-ai-developer-python/)
-[![Maven Central 1.1.0](https://img.shields.io/maven-central/v/com.protegrity/protegrity-ai-developer-edition.svg?style=flat)](https://search.maven.org/artifact/com.protegrity/protegrity-ai-developer-edition)
+[![PyPI 1.3.0](https://img.shields.io/pypi/v/protegrity-ai-developer-python.svg)](https://pypi.org/project/protegrity-ai-developer-python/)
+[![Maven Central 1.2.0](https://img.shields.io/maven-central/v/com.protegrity/protegrity-ai-developer-edition.svg?style=flat)](https://search.maven.org/artifact/com.protegrity/protegrity-ai-developer-edition)
 [![Service Health](https://img.shields.io/badge/service-health-brightgreen.svg?style=flat&logo=statuspage&logoColor=white)](https://www.protegrity.com/developers/status)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-edition)
 </div>
@@ -29,7 +29,7 @@ This repository enables developers to:
 
 **Why This Matters**
 
-AI is transforming every industry, but privacy can’t be an afterthought. Protegrity AI Developer Edition 1.2.0 makes enterprise-grade data discovery and data protection developer-friendly, so you can build secure, privacy-first solutions for both AI pipelines and traditional data workflows. Whether you’re protecting sensitive information in analytics pipelines, business applications, or next-generation AI, Protegrity AI Developer Edition empowers you to innovate confidently while keeping data safe.
+AI is transforming every industry, but privacy can’t be an afterthought. Protegrity AI Developer Edition 1.3.0 makes enterprise-grade data discovery and data protection developer-friendly, so you can build secure, privacy-first solutions for both AI pipelines and traditional data workflows. Whether you’re protecting sensitive information in analytics pipelines, business applications, or next-generation AI, Protegrity AI Developer Edition empowers you to innovate confidently while keeping data safe.
 
 Protegrity AI Developer Edition enables secure data and AI pipelines, including:
 
@@ -162,8 +162,8 @@ The version number of the AI Developer Edition features are provided here for re
 -   Semantic Guardrails: 1.1.1
 -   Synthetic Data: 2.0.0
 -   Anonymization: 2.0.0
--   Python SDK: 1.2.2
--   Java SDK: 1.1.0
+-   Python SDK: 1.3.0
+-   Java SDK: 1.2.0
 
 ## 🛠️ Getting Started
 
@@ -241,7 +241,7 @@ Complete the steps provided here to use the samples provided with AI Developer E
 
     **Data Protection components where API registration is required:**
 
-    These components use the Protegrity-hosted API Service for tokenization, encryption, and protect/unprotect operations. You must register and obtain API credentials before running Data Protection samples.
+    These components use the Protegrity-hosted API Service for tokenization, encryption, and protect/unprotect operations. You must sign in to get API credentials before running Data Protection samples (see step 3 below).
 
     1. Install the `protegrity-ai-developer-python` module.
         > **Note**: It is recommended to install and activate the Python virtual environment before installing the module.
@@ -251,6 +251,7 @@ Complete the steps provided here to use the samples provided with AI Developer E
         The installation completes and the success message is displayed. Alternatively, to build the module from source, refer to [Building the Python module from source](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-python?tab=readme-ov-file#build-the-protegrity-ai-developer-python-module).
     2. For Java samples, the `protegrity-ai-developer-java` module is automatically downloaded from Maven Central when you run a sample for the first time.
         Alternatively, to build the java library from source, refer to [Building the Java module from source](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-java?tab=readme-ov-file#build-the-protegrity-ai-developer-java-modules).
+    3. Sign in with Google or GitHub: run `pty auth login`. The Python and Java SDKs use the saved sign-in automatically. The `pty` command is installed with the Python module, so Java-only users also need it. For details, including headless use and CI, see [Signing in with `pty auth`](https://github.com/Protegrity-AI-Developer-Edition/protegrity-ai-developer-python?tab=readme-ov-file#signing-in-with-pty-auth) in the Python SDK README.
 
 ### Running the Sample Applications
 
